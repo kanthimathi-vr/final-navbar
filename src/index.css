@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply min-h-screen text-white font-sans;
+
+  background: 
+    linear-gradient(rgba(0, 0, 50, 0.6), rgba(81, 92, 34, 0.7)),
+    url('/about-image.jpg') center center / cover no-repeat fixed;
+}
